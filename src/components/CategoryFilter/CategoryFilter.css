@@ -1,0 +1,32 @@
+.category-filter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 48px;
+}
+
+.cat-btn {
+  padding: 8px 20px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--mid);
+  border: 1px solid transparent;
+  border-radius: 2px;
+  transition: all 0.22s var(--ease);
+  cursor: pointer;
+}
+
+.cat-btn:hover {
+  color: var(--white);
+  border-color: var(--border);
+}
+
+.cat-btn--active {
+  color: var(--gold);
+  border-color: var(--gold-dk);
+  background: rgba(201, 169, 110, 0.06);
+}

@@ -1,0 +1,122 @@
+.navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  transition: background 0.4s var(--ease), border-color 0.4s var(--ease), backdrop-filter 0.4s;
+  border-bottom: 1px solid transparent;
+}
+
+.navbar--scrolled {
+  background: rgba(10, 10, 10, 0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-color: var(--border);
+}
+
+.navbar__inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.navbar__left, .navbar__right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex: 1;
+}
+
+.navbar__right { justify-content: flex-end; }
+
+.navbar__link {
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--light);
+  transition: color 0.2s;
+}
+.navbar__link:hover { color: var(--white); }
+
+.navbar__logo {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.logo-text {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  color: var(--white);
+}
+
+.logo-dot {
+  color: var(--gold);
+  font-size: 24px;
+  line-height: 1;
+}
+
+.navbar__icon-btn {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--light);
+  border-radius: 50%;
+  transition: color 0.2s, background 0.2s;
+  position: relative;
+  flex-shrink: 0;
+}
+.navbar__icon-btn:hover { color: var(--white); background: var(--muted); }
+
+.cart-badge {
+  position: absolute;
+  top: 2px; right: 2px;
+  min-width: 16px;
+  height: 16px;
+  background: var(--gold);
+  color: var(--black);
+  font-size: 9px;
+  font-weight: 700;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 3px;
+}
+
+.navbar__search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar__search-input {
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--white);
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-family: var(--font-body);
+  width: 200px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.navbar__search-input:focus { border-color: var(--gold-dk); }
+.navbar__search-input::placeholder { color: var(--mid); }
+
+@media (max-width: 768px) {
+  .navbar__inner { padding: 0 20px; }
+  .navbar__left { display: none; }
+  .navbar__search-input { width: 140px; }
+}
